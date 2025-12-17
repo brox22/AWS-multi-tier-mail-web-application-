@@ -1,8 +1,53 @@
-# 👨🏼‍💻 Deploying a 4 Tier Mailing Web Application on AWS 👨🏼‍💻
-![4TierAppArchitecture!](https://github.com/awanmbandi/aws-real-world-projects/blob/four-tier-mailing-app-project/prod-env-project-architecture.png)
+# 👨🏼‍💻 Deploying a 4 Tier Mailing Web Application on AWS 
 
 ## 
-In this runbook, we will implement the PHP Mailing deployment with multi-tier architecture on AWS. We will be using the Amazon EC2 service on AWS for Webservers and Appservers. For the Mysql database, we will use the RDS service. We'll also see how to connect the Webserver to the Appservers and the Appservers with the Database to achieve a multi-tier application architecture deployment.
+Project Overview
+
+This project demonstrates the deployment of a multi-tier web application on AWS using core cloud services.
+The architecture is designed to separate concerns across different layers to improve scalability, security, and maintainability.
+
+The solution leverages Amazon EC2 instances to host the web and application layers, while a managed relational database is provided using Amazon RDS.
+The project focuses on practical cloud implementation, service integration, and real-world deployment practices.
+
+🏗 Architecture Components
+
+Web Layer: Handles incoming client requests and forwards them to the application layer
+
+Application Layer: Processes business logic and communicates securely with the database
+
+Database Layer: Managed MySQL database hosted on Amazon RDS
+
+Each layer is deployed independently to ensure flexibility and better fault isolation.
+
+⚙️ Technologies & Services Used
+
+Amazon EC2
+
+Amazon RDS (MySQL)
+
+AWS Networking (VPC, Subnets, Security Groups)
+
+Linux-based server configuration
+
+🎯 Project Objectives
+
+Implement a real-world multi-tier architecture on AWS
+
+Understand communication between isolated application layers
+
+Apply cloud best practices for deployment and security
+
+Gain hands-on experience with AWS core services
+
+🚀 Key Learnings
+
+Designing scalable cloud architectures
+
+Secure service-to-service communication
+
+Managing infrastructure components in AWS
+
+Deploying and validating multi-tier applications
 
 ## STEP 1: Create The Base Networking Infrastructure For NAT/ELB, Webservers, Appservers and Database
 ### A) Create The VPC Network
